@@ -7,7 +7,7 @@ import (
 	"strings"
 
 	"github.com/spcameron/press"
-	"github.com/spcameron/test-site/internal/site"
+	"github.com/spcameron/spc-dev/internal/site"
 )
 
 func RunBuild(args []string) (int, error) {

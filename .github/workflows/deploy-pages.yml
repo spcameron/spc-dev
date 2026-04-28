@@ -21,8 +21,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - run: test -f build/public/index.html
-      # TODO: uncomment when deploying with custom domain name
-      # - run: test -f build/public/CNAME
+      - run: test -f build/public/CNAME
       - run: test -f build/public/assets/css/styles.css
 
       - uses: actions/upload-pages-artifact@v4
